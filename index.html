@@ -1,0 +1,1976 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Viewport with safe-area notch support -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- Mobile Standalone / Full-Screen App Meta Tags -->
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Workout" />
+  <meta name="application-name" content="Workout" />
+  <meta name="theme-color" content="#0f172a" />
+
+  <title>Week 1 Workout Checklist</title>
+
+  <!-- Static Inline SVG Favicon (100% self-contained) -->
+  <link
+    id="app-favicon"
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='45%25' r='55%25'%3E%3Cstop offset='0%25' stop-color='%2310b981' stop-opacity='0.34'/%3E%3Cstop offset='100%25' stop-color='%230f172a' stop-opacity='0'/%3E%3C/radialGradient%3E%3ClinearGradient id='arc' x1='0%25' y1='100%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%2310b981'/%3E%3Cstop offset='100%25' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3ClinearGradient id='chk' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2334d399'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='116' fill='%230f172a'/%3E%3Crect x='14' y='14' width='484' height='484' rx='104' fill='none' stroke='%231e293b' stroke-width='10'/%3E%3Ccircle cx='256' cy='240' r='210' fill='url(%23g)'/%3E%3Cpath d='M118 336 C 98 182, 166 96, 256 96 C 346 96, 414 182, 394 336' fill='none' stroke='url(%23arc)' stroke-width='20' stroke-linecap='round' opacity='0.9'/%3E%3Ccircle cx='118' cy='344' r='16' fill='%2310b981'/%3E%3Ccircle cx='394' cy='344' r='16' fill='%2322d3ee'/%3E%3Cpath d='M168 264 L228 322 L348 192' fill='none' stroke='url(%23chk)' stroke-width='36' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M144 398 L206 398 L228 370 L256 422 L282 384 L302 398 L368 398' fill='none' stroke='%2334d399' stroke-width='14' stroke-linecap='round' stroke-linejoin='round' opacity='0.85'/%3E%3C/svg%3E"
+  />
+
+  <!-- Placeholder Apple Touch Icon (dynamically upgraded to sharp PNG on load) -->
+  <link id="apple-touch-icon" rel="apple-touch-icon" sizes="180x180" href="" />
+
+  <!-- Static Inline Web App Manifest (dynamically enhanced with PNG icon on load) -->
+  <link
+    id="app-manifest"
+    rel="manifest"
+    href="data:application/manifest+json,%7B%22name%22%3A%22Week%201%20Workout%20Checklist%22%2C%22short_name%22%3A%22Workout%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%230f172a%22%2C%22theme_color%22%3A%22%230f172a%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'116'%2520fill%3D'%25230f172a'%2F%253E%253Cpath%2520d%3D'M118%2520336%2520C%252098%2520182%2C%2520166%252096%2C%2520256%252096%2520C%2520346%252096%2C%2520414%2520182%2C%2520394%2520336'%2520fill%3D'none'%2520stroke%3D'%252322d3ee'%2520stroke-width%3D'20'%2520stroke-linecap%3D'round'%2F%253E%253Cpath%2520d%3D'M168%2520264%2520L228%2520322%2520L348%2520192'%2520fill%3D'none'%2520stroke%3D'%252310b981'%2520stroke-width%3D'36'%2520stroke-linecap%3D'round'%2520stroke-linejoin%3D'round'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            appbg: '#0f172a',
+            appcard: '#1e293b',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Native mobile feel & safe-area support */
+    html,
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #0f172a;
+      overscroll-behavior-y: none;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Sticky header safe area top padding for notched iOS/Android standalone screens */
+    .safe-header {
+      padding-top: env(safe-area-inset-top);
+    }
+
+    /* Safe area bottom spacing for home-indicator bars */
+    .safe-bottom {
+      padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
+    }
+
+    .safe-modal-bottom {
+      padding-bottom: max(1.25rem, env(safe-area-inset-bottom));
+    }
+
+    /* Smooth circular ring animation for timers */
+    .timer-ring-circle {
+      transition: stroke-dashoffset 0.35s linear, stroke 0.25s ease;
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+    }
+
+    /* Hide scrollbars cleanly where horizontal scrolling isn't needed */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-[#0f172a] text-slate-100 min-h-screen antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+  <!-- Sticky Top App Header -->
+  <header class="safe-header sticky top-0 z-30 bg-[#0f172a]/92 backdrop-blur-md border-b border-slate-800/90">
+    <div class="max-w-5xl mx-auto px-4 py-3 sm:py-3.5">
+      <div class="flex items-center justify-between gap-2.5">
+        <!-- App Brand + Custom Icon Badge -->
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-10 h-10 rounded-xl overflow-hidden shadow-md shadow-emerald-500/10 border border-slate-700/80 shrink-0 bg-[#0f172a]" aria-hidden="true">
+            <!-- Inline SVG matching our custom home-screen app icon -->
+            <svg viewBox="0 0 512 512" class="w-full h-full">
+              <defs>
+                <radialGradient id="hdrGlow" cx="50%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="#10b981" stop-opacity="0.35" />
+                  <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="hdrArc" x1="0%" y1="100%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#10b981" />
+                  <stop offset="100%" stop-color="#22d3ee" />
+                </linearGradient>
+                <linearGradient id="hdrChk" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#34d399" />
+                  <stop offset="100%" stop-color="#10b981" />
+                </linearGradient>
+              </defs>
+              <rect width="512" height="512" rx="116" fill="#0f172a" />
+              <circle cx="256" cy="240" r="210" fill="url(#hdrGlow)" />
+              <path d="M118 336 C 98 182, 166 96, 256 96 C 346 96, 414 182, 394 336" fill="none" stroke="url(#hdrArc)" stroke-width="22" stroke-linecap="round" />
+              <circle cx="118" cy="344" r="16" fill="#10b981" />
+              <circle cx="394" cy="344" r="16" fill="#22d3ee" />
+              <path d="M168 264 L228 322 L348 192" fill="none" stroke="url(#hdrChk)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M144 398 L206 398 L228 370 L256 422 L282 384 L302 398 L368 398" fill="none" stroke="#34d399" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-white truncate leading-tight">
+              Week 1 Workout
+            </h1>
+            <p class="text-[11px] sm:text-xs text-slate-400 truncate">
+              Calisthenics + Jump Rope On-Ramp
+            </p>
+          </div>
+        </div>
+
+        <!-- Header Action Buttons (44px min touch targets) -->
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <!-- Install / Icon Info Button -->
+          <button
+            id="openInstallModalBtn"
+            type="button"
+            class="min-h-[44px] px-2.5 sm:px-3 rounded-xl text-xs font-semibold bg-[#1e293b] hover:bg-slate-700 text-emerald-300 border border-emerald-500/30 inline-flex items-center gap-1.5 transition active:scale-95"
+            title="Preview App Icon & Install Instructions"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" />
+            </svg>
+            <span class="hidden sm:inline">Install / Icon</span>
+            <span class="sm:hidden">Install</span>
+          </button>
+
+          <!-- Mobile Jump to Timers Button -->
+          <button
+            id="scrollToTimersBtn"
+            type="button"
+            class="lg:hidden min-h-[44px] px-2.5 rounded-xl text-xs font-semibold bg-[#1e293b] hover:bg-slate-700 text-amber-300 border border-slate-700 inline-flex items-center gap-1 transition active:scale-95"
+            title="Jump to Workout Timers"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span>Timers</span>
+          </button>
+
+          <!-- Reset Week 1 Button -->
+          <button
+            id="openResetModalBtn"
+            type="button"
+            class="min-h-[44px] min-w-[44px] px-2.5 sm:px-3 rounded-xl text-xs font-semibold bg-[#1e293b] hover:bg-rose-950/70 text-slate-300 hover:text-rose-300 border border-slate-700 hover:border-rose-500/40 inline-flex items-center justify-center gap-1.5 transition active:scale-95"
+            title="Reset Week 1 Progress"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+            </svg>
+            <span class="hidden sm:inline">Reset Week 1</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Overall Week 1 Progress Bar -->
+      <div class="mt-3">
+        <div class="flex items-center justify-between text-xs mb-1.5">
+          <span class="font-semibold text-slate-300">
+            Week 1 Progress:
+            <span id="weeklyCompletedCount" class="text-emerald-400 font-bold">0</span>
+            <span class="text-slate-400">/ 7 days</span>
+          </span>
+          <span id="weeklyPercentLabel" class="font-bold text-emerald-400 tabular-nums">0%</span>
+        </div>
+        <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden border border-slate-700/60">
+          <div
+            id="weeklyProgressBar"
+            class="h-full bg-gradient-to-r from-emerald-500 via-emerald-400 to-cyan-400 rounded-full transition-all duration-500 ease-out"
+            style="width: 0%"
+          ></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="max-w-5xl mx-auto px-4 pt-4 safe-bottom">
+
+    <!-- Mon - Sun Horizontal Day Selector Pills -->
+    <nav aria-label="Week 1 Days" class="mb-5">
+      <div id="daySelectorGrid" class="grid grid-cols-7 gap-1.5 sm:gap-2">
+        <!-- Populated by JS -->
+      </div>
+    </nav>
+
+    <!-- Main Two-Column Grid: Active Day Card + Timers Panel -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+      <!-- Left Column: Active Day Workout Card -->
+      <section class="lg:col-span-7 space-y-4" aria-live="polite">
+        <div id="dayCardContainer" class="bg-[#1e293b] border border-slate-700/80 rounded-2xl p-4 sm:p-6 shadow-xl">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <!-- Prev / Next Day Buttons -->
+        <div class="grid grid-cols-2 gap-3">
+          <button
+            id="prevDayBtn"
+            type="button"
+            class="min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#1e293b] hover:bg-slate-700 border border-slate-700 text-sm font-bold text-slate-200 transition active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+            </svg>
+            Previous Day
+          </button>
+          <button
+            id="nextDayBtn"
+            type="button"
+            class="min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#1e293b] hover:bg-slate-700 border border-slate-700 text-sm font-bold text-slate-200 transition active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
+          >
+            Next Day
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Right Column: Built-in Timers Panel -->
+      <aside id="timersPanel" class="lg:col-span-5 lg:sticky lg:top-36 bg-[#1e293b] border border-slate-700/80 rounded-2xl p-4 sm:p-5 shadow-xl scroll-mt-36">
+        <div class="flex items-center justify-between gap-2 mb-3.5">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            <h2 class="text-base font-extrabold text-white">Workout Timers</h2>
+          </div>
+
+          <div class="flex items-center gap-1.5">
+            <!-- Screen Wake Lock Indicator -->
+            <span
+              id="wakeLockBadge"
+              class="hidden items-center gap-1 px-2 py-1 rounded-lg text-[10px] font-bold uppercase tracking-wider bg-emerald-500/15 text-emerald-300 border border-emerald-500/30"
+              title="Screen stays awake while timer is running"
+            >
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              Awake
+            </span>
+
+            <!-- Sound On / Off Toggle -->
+            <button
+              id="muteToggleBtn"
+              type="button"
+              class="min-h-[44px] px-3 rounded-xl text-xs font-semibold bg-[#0f172a] hover:bg-slate-800 text-slate-200 border border-slate-700 inline-flex items-center gap-1.5 transition active:scale-95"
+              title="Toggle Timer Audio Cues"
+            >
+              <span id="muteIcon"></span>
+              <span id="muteLabel">Sound On</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Timer Mode Tabs -->
+        <div class="grid grid-cols-2 gap-1.5 p-1 bg-[#0f172a] rounded-xl border border-slate-700/80 mb-4">
+          <button
+            id="tabStrengthTimer"
+            type="button"
+            class="min-h-[44px] py-2 px-3 rounded-lg text-xs sm:text-sm font-bold transition bg-[#1e293b] text-white shadow"
+          >
+            Rest &amp; Plank
+          </button>
+          <button
+            id="tabJumpTimer"
+            type="button"
+            class="min-h-[44px] py-2 px-3 rounded-lg text-xs sm:text-sm font-bold transition text-slate-400 hover:text-slate-200"
+          >
+            Jump Rope (W1)
+          </button>
+        </div>
+
+        <!-- TAB 1: Strength Rest & Plank Timer -->
+        <div id="strengthTimerView" class="space-y-4">
+          <!-- Preset Buttons -->
+          <div class="grid grid-cols-4 gap-2">
+            <button type="button" data-preset="60" data-label="Rest (60s)" class="preset-btn min-h-[48px] py-2 px-1 rounded-xl text-xs font-extrabold bg-sky-500/15 text-sky-300 border border-sky-500/40 hover:bg-sky-500/25 transition active:scale-95">
+              60s
+              <span class="block text-[10px] font-medium text-sky-400/80">Rest</span>
+            </button>
+            <button type="button" data-preset="75" data-label="Rest (75s)" class="preset-btn min-h-[48px] py-2 px-1 rounded-xl text-xs font-extrabold bg-[#0f172a] text-slate-200 border border-slate-700 hover:bg-slate-800 transition active:scale-95">
+              75s
+              <span class="block text-[10px] font-medium text-slate-400">Rest</span>
+            </button>
+            <button type="button" data-preset="90" data-label="Rest (90s)" class="preset-btn min-h-[48px] py-2 px-1 rounded-xl text-xs font-extrabold bg-[#0f172a] text-slate-200 border border-slate-700 hover:bg-slate-800 transition active:scale-95">
+              90s
+              <span class="block text-[10px] font-medium text-slate-400">Rest</span>
+            </button>
+            <button type="button" data-preset="45" data-label="Plank Hold (45s)" class="preset-btn min-h-[48px] py-2 px-1 rounded-xl text-xs font-extrabold bg-amber-500/15 text-amber-300 border border-amber-500/40 hover:bg-amber-500/25 transition active:scale-95">
+              45s
+              <span class="block text-[10px] font-medium text-amber-400/80">Plank</span>
+            </button>
+          </div>
+
+          <!-- Circular Countdown Ring Display -->
+          <div id="strengthTimerBanner" class="rounded-2xl p-5 bg-[#0f172a] border border-slate-700/80 flex flex-col items-center justify-center">
+            <div class="relative w-44 h-44 flex items-center justify-center">
+              <svg class="w-44 h-44" viewBox="0 0 160 160">
+                <circle cx="80" cy="80" r="68" fill="none" stroke="#1e293b" stroke-width="10" />
+                <circle
+                  id="strengthRingCircle"
+                  class="timer-ring-circle"
+                  cx="80"
+                  cy="80"
+                  r="68"
+                  fill="none"
+                  stroke="#38bdf8"
+                  stroke-width="10"
+                  stroke-linecap="round"
+                  stroke-dasharray="427.26"
+                  stroke-dashoffset="0"
+                />
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-3">
+                <span id="strengthTimerStatus" class="text-[11px] font-extrabold uppercase tracking-wider text-sky-400">
+                  Rest (60s)
+                </span>
+                <span id="strengthTimerDisplay" class="text-4xl font-extrabold tabular-nums tracking-tight text-white mt-0.5">
+                  01:00
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <div class="grid grid-cols-2 gap-2.5">
+            <button
+              id="strengthStartPauseBtn"
+              type="button"
+              class="min-h-[48px] py-3 px-4 rounded-xl text-sm font-extrabold bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition shadow-lg shadow-emerald-500/20 active:scale-95"
+            >
+              Start
+            </button>
+            <button
+              id="strengthResetBtn"
+              type="button"
+              class="min-h-[48px] py-3 px-4 rounded-xl text-sm font-bold bg-[#0f172a] hover:bg-slate-800 text-slate-200 border border-slate-700 transition active:scale-95"
+            >
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 2: Jump Rope Week 1 Interval Timer (5s Ready -> 20s Jump / 40s Rest × 6) -->
+        <div id="jumpTimerView" class="hidden space-y-4">
+          <!-- Phase Banner -->
+          <div id="jumpPhaseBanner" class="rounded-2xl p-5 text-center bg-[#0f172a] border-2 border-amber-500/40 transition-all">
+            <div class="flex items-center justify-between text-xs font-bold mb-2">
+              <span id="jumpRoundLabel" class="px-2.5 py-1 rounded-full bg-[#1e293b] text-slate-200 border border-slate-700">
+                Round 1 / 6
+              </span>
+              <span class="text-slate-400">20s Jump / 40s Rest</span>
+            </div>
+
+            <p id="jumpPhaseTitle" class="text-base font-extrabold uppercase tracking-widest text-amber-400 mt-2">
+              GET READY
+            </p>
+            <div id="jumpTimerDisplay" class="text-5xl font-extrabold tabular-nums tracking-tight text-white my-2">
+              00:05
+            </div>
+
+            <!-- Phase Progress Bar -->
+            <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden mt-2">
+              <div id="jumpPhaseProgress" class="h-full bg-amber-400 rounded-full transition-all duration-300" style="width: 100%"></div>
+            </div>
+
+            <!-- 6 Round Dots -->
+            <div id="jumpRoundDots" class="flex items-center justify-center gap-2.5 mt-4">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <div class="grid grid-cols-2 gap-2.5">
+            <button
+              id="jumpStartPauseBtn"
+              type="button"
+              class="min-h-[48px] py-3 px-4 rounded-xl text-sm font-extrabold bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition shadow-lg shadow-emerald-500/20 active:scale-95"
+            >
+              Start Intervals
+            </button>
+            <button
+              id="jumpResetBtn"
+              type="button"
+              class="min-h-[48px] py-3 px-4 rounded-xl text-sm font-bold bg-[#0f172a] hover:bg-slate-800 text-slate-200 border border-slate-700 transition active:scale-95"
+            >
+              Reset
+            </button>
+          </div>
+
+          <p class="text-[11px] text-slate-400 text-center leading-relaxed">
+            Starts with a <span class="text-amber-300 font-semibold">5s countdown</span>, then runs <span class="text-emerald-300 font-semibold">6 × 20s jump</span> / <span class="text-sky-300 font-semibold">40s rest</span>. Completed rounds auto-check on Tue &amp; Sat.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- MODAL 1: Install / Home Screen App Icon Preview Modal -->
+  <div id="installModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-[#0f172a]/85 backdrop-blur-sm p-0 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="safe-modal-bottom bg-[#1e293b] border-t sm:border border-slate-700 rounded-t-3xl sm:rounded-2xl max-w-md w-full p-5 sm:p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between gap-3 mb-4">
+        <h3 id="installModalTitle" class="text-lg font-extrabold text-white">Pin to Home Screen</h3>
+        <button
+          id="closeInstallModalBtn"
+          type="button"
+          class="min-h-[44px] min-w-[44px] rounded-xl bg-[#0f172a] hover:bg-slate-800 text-slate-300 border border-slate-700 flex items-center justify-center transition"
+          aria-label="Close Install Guide"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Home Screen Icon Preview Card -->
+      <div class="rounded-2xl bg-[#0f172a] border border-slate-700/80 p-5 flex flex-col items-center text-center mb-5">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-3">Home Screen Icon Preview</span>
+        <div class="flex flex-col items-center">
+          <div class="w-20 h-20 rounded-[22px] overflow-hidden shadow-xl shadow-emerald-500/15 ring-1 ring-slate-600/70 bg-[#0f172a]">
+            <img id="iconPreviewImg" alt="Workout Custom App Icon" class="w-full h-full object-cover" />
+          </div>
+          <span class="text-xs font-semibold text-white mt-2 tracking-tight">Workout</span>
+        </div>
+        <p class="text-[11px] text-slate-400 mt-3 max-w-xs">
+          Once hosted on GitHub Pages or Netlify, this app launches full-screen with a dark status bar and keeps your screen awake during timers.
+        </p>
+      </div>
+
+      <!-- Browser Instructions -->
+      <div class="space-y-3 text-xs text-slate-300">
+        <div class="p-3.5 rounded-xl bg-[#0f172a]/80 border border-slate-700/70">
+          <p class="font-bold text-emerald-400 mb-1">Chrome (Android)</p>
+          <p>Tap the <span class="font-semibold text-white">three-dot menu (⋮)</span> in the top-right corner, tap <span class="font-semibold text-white">Add to Home screen</span>, choose <span class="font-semibold text-white">Install</span> or <span class="font-semibold text-white">Create shortcut</span>, and confirm.</p>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-[#0f172a]/80 border border-slate-700/70">
+          <p class="font-bold text-sky-400 mb-1">Samsung Internet</p>
+          <p>Tap the <span class="font-semibold text-white">menu icon (≡)</span> at the bottom right, select <span class="font-semibold text-white">Add page to</span>, then tap <span class="font-semibold text-white">Home screen</span>.</p>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-[#0f172a]/80 border border-slate-700/70">
+          <p class="font-bold text-amber-300 mb-1">Safari (iPhone / iPad)</p>
+          <p>Tap the <span class="font-semibold text-white">Share</span> button in the toolbar, scroll down and tap <span class="font-semibold text-white">Add to Home Screen</span>, then tap <span class="font-semibold text-white">Add</span>.</p>
+        </div>
+      </div>
+
+      <button
+        id="doneInstallModalBtn"
+        type="button"
+        class="mt-5 w-full min-h-[48px] rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm transition active:scale-95"
+      >
+        Got It
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Reset Week 1 Confirmation Modal (No browser alert/confirm) -->
+  <div id="resetModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#0f172a]/85 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="resetModalTitle">
+    <div class="bg-[#1e293b] border border-slate-700 rounded-2xl max-w-sm w-full p-6 shadow-2xl">
+      <div class="w-12 h-12 rounded-xl bg-rose-500/15 border border-rose-500/30 text-rose-400 flex items-center justify-center mb-4">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />
+        </svg>
+      </div>
+      <h3 id="resetModalTitle" class="text-lg font-extrabold text-white">Reset Week 1 Progress?</h3>
+      <p class="text-sm text-slate-300 mt-1.5 leading-relaxed">
+        This clears all checked sets, jump rope rounds, recovery check-ins, and workout notes for Week 1. This cannot be undone.
+      </p>
+      <div class="grid grid-cols-2 gap-2.5 mt-6">
+        <button
+          id="cancelResetBtn"
+          type="button"
+          class="min-h-[48px] py-2.5 px-4 rounded-xl text-sm font-bold bg-[#0f172a] hover:bg-slate-800 text-slate-200 border border-slate-700 transition"
+        >
+          Cancel
+        </button>
+        <button
+          id="confirmResetBtn"
+          type="button"
+          class="min-h-[48px] py-2.5 px-4 rounded-xl text-sm font-extrabold bg-rose-600 hover:bg-rose-500 text-white transition"
+        >
+          Yes, Reset
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Script -->
+  <script>
+    /*************************************************************************
+     * 1. SELF-CONTAINED CUSTOM APP ICON & WEB APP MANIFEST GENERATOR
+     *    Renders our exact athletic icon onto a 512x512 Canvas, exports sharp
+     *    PNG data URLs for apple-touch-icon (180x180) & manifest icons so
+     *    Android Chrome, Samsung Internet, and iOS/iPadOS Safari all render
+     *    a crisp native icon on the home screen.
+     *************************************************************************/
+    function drawAthleticIconOnCanvas(size) {
+      const canvas = document.createElement('canvas');
+      canvas.width = size;
+      canvas.height = size;
+      const ctx = canvas.getContext('2d');
+      const s = size / 512;
+
+      ctx.save();
+      ctx.scale(s, s);
+
+      // 1. Dark slate background (full bleed for maskable icons, rounded visual feel)
+      ctx.fillStyle = '#0f172a';
+      ctx.fillRect(0, 0, 512, 512);
+
+      // Subtle outer frame inset
+      ctx.strokeStyle = '#1e293b';
+      ctx.lineWidth = 10;
+      ctx.beginPath();
+      if (ctx.roundRect) {
+        ctx.roundRect(14, 14, 484, 484, 104);
+      } else {
+        ctx.rect(14, 14, 484, 484);
+      }
+      ctx.stroke();
+
+      // 2. Subtle emerald radial glow in center
+      const glow = ctx.createRadialGradient(256, 236, 10, 256, 236, 220);
+      glow.addColorStop(0, 'rgba(16, 185, 129, 0.36)');
+      glow.addColorStop(0.65, 'rgba(16, 185, 129, 0.08)');
+      glow.addColorStop(1, 'rgba(15, 23, 42, 0)');
+      ctx.fillStyle = glow;
+      ctx.beginPath();
+      ctx.arc(256, 236, 220, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 3. Jump-rope / athletic arc sweeping over the checkmark
+      const arcGrad = ctx.createLinearGradient(110, 340, 400, 100);
+      arcGrad.addColorStop(0, '#10b981');
+      arcGrad.addColorStop(1, '#22d3ee');
+      ctx.strokeStyle = arcGrad;
+      ctx.lineWidth = 22;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(118, 336);
+      ctx.bezierCurveTo(98, 182, 166, 96, 256, 96);
+      ctx.bezierCurveTo(346, 96, 414, 182, 394, 336);
+      ctx.stroke();
+
+      // Rope handle nodes
+      ctx.fillStyle = '#10b981';
+      ctx.beginPath();
+      ctx.arc(118, 344, 16, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = '#22d3ee';
+      ctx.beginPath();
+      ctx.arc(394, 344, 16, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 4. Bold emerald checkmark
+      const chkGrad = ctx.createLinearGradient(168, 192, 348, 322);
+      chkGrad.addColorStop(0, '#34d399');
+      chkGrad.addColorStop(1, '#10b981');
+      ctx.strokeStyle = chkGrad;
+      ctx.lineWidth = 38;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      ctx.moveTo(168, 264);
+      ctx.lineTo(228, 322);
+      ctx.lineTo(348, 192);
+      ctx.stroke();
+
+      // 5. Heart / athletic pulse line underneath
+      ctx.strokeStyle = 'rgba(52, 211, 153, 0.9)';
+      ctx.lineWidth = 14;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      ctx.moveTo(144, 398);
+      ctx.lineTo(206, 398);
+      ctx.lineTo(228, 370);
+      ctx.lineTo(256, 422);
+      ctx.lineTo(282, 384);
+      ctx.lineTo(302, 398);
+      ctx.lineTo(368, 398);
+      ctx.stroke();
+
+      ctx.restore();
+      return canvas.toDataURL('image/png');
+    }
+
+    function initHomeScreenIconsAndManifest() {
+      try {
+        const png512 = drawAthleticIconOnCanvas(512);
+        const png180 = drawAthleticIconOnCanvas(180);
+
+        // Attach 180x180 PNG to apple-touch-icon for iOS / iPadOS home screen
+        const appleIconLink = document.getElementById('apple-touch-icon');
+        if (appleIconLink) {
+          appleIconLink.href = png180;
+        }
+
+        // Set Install modal preview image
+        const previewImg = document.getElementById('iconPreviewImg');
+        if (previewImg) {
+          previewImg.src = png512;
+        }
+
+        // Build dynamic Web App Manifest with embedded 512x512 & 180x180 PNG icons
+        const manifestObj = {
+          name: 'Week 1 Workout Checklist',
+          short_name: 'Workout',
+          description: 'Calisthenics & Jump Rope On-Ramp — Week 1 Interactive Tracker',
+          start_url: window.location.href.split('#')[0],
+          display: 'standalone',
+          orientation: 'portrait',
+          background_color: '#0f172a',
+          theme_color: '#0f172a',
+          icons: [
+            {
+              src: png180,
+              sizes: '180x180',
+              type: 'image/png',
+              purpose: 'any',
+            },
+            {
+              src: png512,
+              sizes: '512x512',
+              type: 'image/png',
+              purpose: 'any maskable',
+            },
+          ],
+        };
+
+        const manifestBlob = new Blob([JSON.stringify(manifestObj)], {
+          type: 'application/manifest+json',
+        });
+        const manifestUrl = URL.createObjectURL(manifestBlob);
+        const manifestLink = document.getElementById('app-manifest');
+        if (manifestLink) {
+          manifestLink.href = manifestUrl;
+        }
+      } catch (err) {
+        // Fallback: static SVG favicon & inline data-URL manifest in <head> remain active
+      }
+    }
+
+    /*************************************************************************
+     * 2. FULL WEEK 1 SCHEDULE DATA (MON–SUN)
+     *************************************************************************/
+    const WORKOUT_A_EXERCISES = [
+      {
+        id: 'incline-pushups',
+        name: 'Incline Push-Ups',
+        target: '3 sets × 8–15 reps',
+        cue: 'Hands on kitchen counter or sturdy bench',
+        sets: 3,
+      },
+      {
+        id: 'bodyweight-squats',
+        name: 'Bodyweight Squats',
+        target: '3 sets × 10–15 reps',
+        cue: 'Tap a chair behind you for consistent depth if needed',
+        sets: 3,
+      },
+      {
+        id: 'inverted-rows',
+        name: 'Inverted Rows',
+        target: '3 sets × 8–12 reps',
+        cue: 'Lie under a sturdy table, grip edge, pull chest up',
+        sets: 3,
+      },
+      {
+        id: 'glute-bridges',
+        name: 'Glute Bridges',
+        target: '3 sets × 12–15 reps',
+        cue: 'Squeeze glutes at the top for 1 second',
+        sets: 3,
+      },
+      {
+        id: 'dead-bugs',
+        name: 'Dead Bugs',
+        target: '3 sets × 8–10 reps/side',
+        cue: 'Keep lower back pressed flat to the floor',
+        sets: 3,
+      },
+    ];
+
+    const WORKOUT_B_EXERCISES = [
+      {
+        id: 'reverse-lunges',
+        name: 'Reverse Lunges',
+        target: '3 sets × 8–10 reps/leg',
+        cue: 'Hold a wall or chair lightly for balance',
+        sets: 3,
+      },
+      {
+        id: 'pike-pushups',
+        name: 'Pike Push-Ups',
+        target: '3 sets × 6–12 reps',
+        cue: 'Hips lifted in inverted V; elevate hands on low step to ease',
+        sets: 3,
+      },
+      {
+        id: 'band-pullups',
+        name: 'Band-Assisted Pull-Ups',
+        target: '3 sets × 8–12 reps',
+        cue: 'Or single-arm Backpack Rows loaded with books',
+        sets: 3,
+      },
+      {
+        id: 'chair-dips',
+        name: 'Chair or Bench Dips',
+        target: '3 sets × 8–12 reps',
+        cue: 'Keep knees bent and feet closer to control load',
+        sets: 3,
+      },
+      {
+        id: 'forearm-plank',
+        name: 'Forearm Plank',
+        target: '3 sets × 20–45 sec',
+        cue: 'Brace core and keep hips level — tap Plank 45s timer',
+        sets: 3,
+        hasPlankShortcut: true,
+      },
+    ];
+
+    const JOINT_SAVING_CUES = [
+      'Jump on a rubber mat, hardwood, or asphalt (avoid bare concrete)',
+      'Wear cushioned athletic shoes',
+      'Stay low — keep feet barely 1–2 inches off the floor',
+      'Practice the alternating boxer step to cut single-leg impact',
+    ];
+
+    const WEEK_DATA = [
+      {
+        id: 'mon',
+        dayName: 'Monday',
+        shortName: 'Mon',
+        title: 'Calisthenics Strength (Workout A)',
+        duration: '35–40 min',
+        type: 'strength',
+        restNote: 'Rest 60–90s between sets. Stop 1–2 reps before form breaks down.',
+        exercises: WORKOUT_A_EXERCISES,
+        notesPlaceholder: 'Log reps, counter/bench height, energy level, or form notes...',
+      },
+      {
+        id: 'tue',
+        dayName: 'Tuesday',
+        shortName: 'Tue',
+        title: 'Jump Rope On-Ramp + Brisk Walk',
+        duration: '30 min',
+        type: 'cardio',
+        jumpRounds: 6,
+        cues: JOINT_SAVING_CUES,
+        tasks: [
+          {
+            id: 'brisk-walk',
+            name: '20 min Brisk Walk',
+            detail: 'Steady, brisk pace right after your jump rope intervals',
+          },
+        ],
+        notesPlaceholder: 'Log jumping surface, shoe feel, boxer step rhythm, or shin/calf feel...',
+      },
+      {
+        id: 'wed',
+        dayName: 'Wednesday',
+        shortName: 'Wed',
+        title: 'Calisthenics Strength (Workout B)',
+        duration: '35–40 min',
+        type: 'strength',
+        restNote: 'Rest 60–90s between sets. Focus on slow, controlled reps.',
+        exercises: WORKOUT_B_EXERCISES,
+        notesPlaceholder: 'Log reps, backpack weight/band tension, plank hold times, or soreness...',
+      },
+      {
+        id: 'thu',
+        dayName: 'Thursday',
+        shortName: 'Thu',
+        title: 'Active Recovery',
+        duration: '20–30 min',
+        type: 'recovery',
+        restNote: 'Keep intensity light today so muscles and lower-leg joints adapt smoothly.',
+        tasks: [
+          {
+            id: 'easy-walk',
+            name: '20–30 min Easy Walk',
+            detail: 'Relaxed pace to promote blood flow and shake out stiffness',
+          },
+          {
+            id: 'light-stretching',
+            name: 'Light Stretching: Calves, Shins, Hips & Shoulders',
+            detail: 'Hold gentle stretches 20–30 sec each; no forcing range of motion',
+          },
+          {
+            id: 'protein-anchor',
+            name: 'Protein Anchor Check-In',
+            detail: '2 palm-sized protein portions per meal, no calorie tracking needed',
+          },
+        ],
+        notesPlaceholder: 'Note how your calves, shins, knees, and appetite cues feel today...',
+      },
+      {
+        id: 'fri',
+        dayName: 'Friday',
+        shortName: 'Fri',
+        title: 'Calisthenics Strength (Workout A)',
+        duration: '35–40 min',
+        type: 'strength',
+        restNote: 'Rest 60–90s between sets. Compare reps with Monday and keep form sharp.',
+        exercises: WORKOUT_A_EXERCISES,
+        notesPlaceholder: 'Log reps vs. Monday, energy, and any exercises ready to progress...',
+      },
+      {
+        id: 'sat',
+        dayName: 'Saturday',
+        shortName: 'Sat',
+        title: 'Jump Rope On-Ramp + Brisk Walk',
+        duration: '30 min',
+        type: 'cardio',
+        jumpRounds: 6,
+        cues: JOINT_SAVING_CUES,
+        tasks: [
+          {
+            id: 'brisk-walk',
+            name: '20 min Brisk Walk',
+            detail: 'Steady, brisk pace right after your jump rope intervals',
+          },
+        ],
+        notesPlaceholder: 'Log how Saturday intervals felt compared to Tuesday...',
+      },
+      {
+        id: 'sun',
+        dayName: 'Sunday',
+        shortName: 'Sun',
+        title: 'Full Rest & Weekly Reflection',
+        duration: 'Rest Day',
+        type: 'rest',
+        restNote: 'Rest is when your body rebuilds stronger muscle and tendon resilience.',
+        tasks: [
+          {
+            id: 'full-rest',
+            name: 'Full Rest Day Completed',
+            detail: 'No structured workouts — hydrate, prioritize protein, and recharge',
+          },
+          {
+            id: 'joint-checkin',
+            name: 'Joint & Recovery Check-In: Calves/shins feel fresh?',
+            detail: 'Check off if lower legs feel fresh and ready for Week 2 (30s/30s × 8)',
+          },
+        ],
+        notesPlaceholder: 'Week 1 Reflection: What went well? Any lingering shin/calf tightness? Goals for Week 2...',
+      },
+    ];
+
+    /*************************************************************************
+     * 3. STATE MANAGEMENT & LOCAL STORAGE ("workout_checklist_w1_v1")
+     *************************************************************************/
+    const STORAGE_KEY = 'workout_checklist_w1_v1';
+
+    function getDefaultState() {
+      return {
+        activeDayId: 'mon',
+        sets: {},        // e.g. "mon_incline-pushups": [true, false, false]
+        jumpRounds: {},  // e.g. "tue": [true, true, false, false, false, false]
+        tasks: {},       // e.g. "tue_brisk-walk": true
+        dayNotes: {},    // e.g. "mon": "Incline on kitchen counter..."
+        soundMuted: false,
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return getDefaultState();
+        const parsed = JSON.parse(raw);
+        return { ...getDefaultState(), ...parsed };
+      } catch (e) {
+        return getDefaultState();
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        // Ignore private browsing / storage quota errors gracefully
+      }
+    }
+
+    let appState = loadState();
+
+    /*************************************************************************
+     * 4. COMPLETION & DATA HELPERS
+     *************************************************************************/
+    function getSetArray(dayId, exId, count = 3) {
+      const key = `${dayId}_${exId}`;
+      if (!Array.isArray(appState.sets[key]) || appState.sets[key].length !== count) {
+        appState.sets[key] = Array(count).fill(false);
+      }
+      return appState.sets[key];
+    }
+
+    function getJumpRoundArray(dayId, count = 6) {
+      if (!Array.isArray(appState.jumpRounds[dayId]) || appState.jumpRounds[dayId].length !== count) {
+        appState.jumpRounds[dayId] = Array(count).fill(false);
+      }
+      return appState.jumpRounds[dayId];
+    }
+
+    function isDayComplete(day) {
+      if (day.type === 'strength') {
+        return day.exercises.every((ex) => getSetArray(day.id, ex.id, ex.sets).every(Boolean));
+      }
+      if (day.type === 'cardio') {
+        const roundsDone = getJumpRoundArray(day.id, day.jumpRounds).every(Boolean);
+        const tasksDone = day.tasks.every((t) => Boolean(appState.tasks[`${day.id}_${t.id}`]));
+        return roundsDone && tasksDone;
+      }
+      return day.tasks.every((t) => Boolean(appState.tasks[`${day.id}_${t.id}`]));
+    }
+
+    function toggleDayComplete(day) {
+      const nextVal = !isDayComplete(day);
+      if (day.type === 'strength') {
+        day.exercises.forEach((ex) => {
+          appState.sets[`${day.id}_${ex.id}`] = Array(ex.sets).fill(nextVal);
+        });
+      } else {
+        if (day.type === 'cardio') {
+          appState.jumpRounds[day.id] = Array(day.jumpRounds).fill(nextVal);
+        }
+        day.tasks.forEach((t) => {
+          appState.tasks[`${day.id}_${t.id}`] = nextVal;
+        });
+      }
+      saveState();
+      renderAll();
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    /*************************************************************************
+     * 5. SCREEN WAKE LOCK API (KEEP PHONE SCREEN ON DURING TIMERS)
+     *************************************************************************/
+    let wakeLockSentinel = null;
+
+    function updateWakeLockBadge(active) {
+      const badge = document.getElementById('wakeLockBadge');
+      if (!badge) return;
+      if (active) {
+        badge.classList.remove('hidden');
+        badge.classList.add('inline-flex');
+      } else {
+        badge.classList.add('hidden');
+        badge.classList.remove('inline-flex');
+      }
+    }
+
+    async function requestWakeLock() {
+      try {
+        if ('wakeLock' in navigator && !wakeLockSentinel) {
+          wakeLockSentinel = await navigator.wakeLock.request('screen');
+          updateWakeLockBadge(true);
+          wakeLockSentinel.addEventListener('release', () => {
+            wakeLockSentinel = null;
+            updateWakeLockBadge(false);
+          });
+        }
+      } catch (err) {
+        // Safe fallback if browser denies Wake Lock (e.g. battery saver or iframe)
+        updateWakeLockBadge(false);
+      }
+    }
+
+    async function releaseWakeLock() {
+      try {
+        if (wakeLockSentinel) {
+          await wakeLockSentinel.release();
+          wakeLockSentinel = null;
+        }
+      } catch (err) {
+        // Ignore release errors
+      } finally {
+        updateWakeLockBadge(false);
+      }
+    }
+
+    // Re-acquire Wake Lock if user returns to app while a timer is still running
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible' && (strengthInterval || jumpInterval)) {
+        requestWakeLock();
+      }
+    });
+
+    /*************************************************************************
+     * 6. WEB AUDIO API — DISTINCT CHIMES & INTERVAL BEEPS
+     *************************************************************************/
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) {
+          audioCtx = new AudioContextClass();
+        }
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playTone(freq = 660, duration = 0.14, type = 'sine', volume = 0.14) {
+      if (appState.soundMuted) return;
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      try {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, ctx.currentTime);
+        gain.gain.setValueAtTime(volume, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + duration);
+      } catch (e) {
+        // Ignore audio errors
+      }
+    }
+
+    function playCountdownTick() {
+      playTone(540, 0.08, 'sine', 0.1);
+    }
+
+    function playJumpStartBeep() {
+      // High crisp double-chirp for JUMP!
+      playTone(880, 0.14, 'triangle', 0.16);
+      setTimeout(() => playTone(1174.66, 0.18, 'triangle', 0.16), 130);
+    }
+
+    function playRestStartBeep() {
+      // Calm descending tone for REST
+      playTone(523.25, 0.16, 'sine', 0.14);
+      setTimeout(() => playTone(392.0, 0.22, 'sine', 0.14), 140);
+    }
+
+    function playCompletionChime() {
+      // Triumphant 3-note chime
+      playTone(587.33, 0.14, 'sine', 0.15); // D5
+      setTimeout(() => playTone(783.99, 0.14, 'sine', 0.15), 130); // G5
+      setTimeout(() => playTone(1046.5, 0.32, 'sine', 0.16), 260); // C6
+    }
+
+    function updateMuteUI() {
+      const iconEl = document.getElementById('muteIcon');
+      const labelEl = document.getElementById('muteLabel');
+      if (appState.soundMuted) {
+        iconEl.innerHTML = `<svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.531V19.94a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.506-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.395C2.806 8.757 3.63 8.25 4.51 8.25H6.75z" /></svg>`;
+        labelEl.textContent = 'Muted';
+      } else {
+        iconEl.innerHTML = `<svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" /></svg>`;
+        labelEl.textContent = 'Sound On';
+      }
+    }
+
+    /*************************************************************************
+     * 7. RENDERING UI (PROGRESS, DAY PILLS, WORKOUT CARD)
+     *************************************************************************/
+    function renderWeeklyProgress() {
+      const completedCount = WEEK_DATA.filter((d) => isDayComplete(d)).length;
+      const pct = Math.round((completedCount / WEEK_DATA.length) * 100);
+
+      document.getElementById('weeklyCompletedCount').textContent = completedCount;
+      document.getElementById('weeklyPercentLabel').textContent = `${pct}%`;
+      document.getElementById('weeklyProgressBar').style.width = `${pct}%`;
+    }
+
+    function renderDaySelector() {
+      const container = document.getElementById('daySelectorGrid');
+      container.innerHTML = '';
+
+      WEEK_DATA.forEach((day) => {
+        const isActive = day.id === appState.activeDayId;
+        const isDone = isDayComplete(day);
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = [
+          'min-h-[56px] flex flex-col items-center justify-center py-2 px-1 rounded-xl border transition-all text-center active:scale-95',
+          isActive
+            ? 'bg-[#1e293b] border-emerald-400 ring-1 ring-emerald-400/50 text-white shadow-lg'
+            : 'bg-[#1e293b]/55 border-slate-800 text-slate-400 hover:bg-[#1e293b] hover:text-slate-200',
+        ].join(' ');
+
+        const dotStyle = isDone
+          ? 'bg-emerald-500 text-slate-950 font-extrabold'
+          : day.type === 'cardio'
+            ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40'
+            : day.type === 'strength'
+              ? 'bg-sky-500/20 text-sky-300 border border-sky-500/40'
+              : day.type === 'recovery'
+                ? 'bg-teal-500/20 text-teal-300 border border-teal-500/40'
+                : 'bg-purple-500/20 text-purple-300 border border-purple-500/40';
+
+        const dotSymbol = isDone
+          ? '✓'
+          : day.type === 'cardio'
+            ? '⚡'
+            : day.type === 'strength'
+              ? '●'
+              : day.type === 'recovery'
+                ? '✦'
+                : '☾';
+
+        btn.innerHTML = `
+          <span class="text-[11px] sm:text-xs font-bold tracking-wide">${day.shortName}</span>
+          <span class="mt-1.5 w-5 h-5 rounded-full flex items-center justify-center text-[10px] ${dotStyle}">
+            ${dotSymbol}
+          </span>
+        `;
+
+        btn.addEventListener('click', () => {
+          selectDay(day.id);
+        });
+
+        container.appendChild(btn);
+      });
+    }
+
+    function selectDay(dayId) {
+      appState.activeDayId = dayId;
+      saveState();
+      renderAll();
+
+      // Auto-highlight relevant timer tab if neither timer is actively running
+      if (!strengthInterval && !jumpInterval) {
+        const day = WEEK_DATA.find((d) => d.id === dayId);
+        if (day && day.type === 'cardio') {
+          switchTimerTab('jump');
+        } else if (day && day.type === 'strength') {
+          switchTimerTab('strength');
+        }
+      }
+    }
+
+    function renderActiveDayCard() {
+      const dayIndex = WEEK_DATA.findIndex((d) => d.id === appState.activeDayId);
+      const day = WEEK_DATA[dayIndex] || WEEK_DATA[0];
+      const isDone = isDayComplete(day);
+
+      // Update Prev / Next buttons
+      document.getElementById('prevDayBtn').disabled = dayIndex === 0;
+      document.getElementById('nextDayBtn').disabled = dayIndex === WEEK_DATA.length - 1;
+
+      const container = document.getElementById('dayCardContainer');
+
+      const typeBadgeMap = {
+        strength: 'bg-sky-500/15 text-sky-300 border-sky-500/35',
+        cardio: 'bg-amber-500/15 text-amber-300 border-amber-500/35',
+        recovery: 'bg-teal-500/15 text-teal-300 border-teal-500/35',
+        rest: 'bg-purple-500/15 text-purple-300 border-purple-500/35',
+      };
+
+      let html = `
+        <!-- Active Day Header -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-700/80">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full border ${typeBadgeMap[day.type]}">
+                ${day.dayName}
+              </span>
+              <span class="text-xs font-semibold text-slate-400">⏱ ${day.duration}</span>
+            </div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-white mt-1.5 leading-snug">${day.title}</h2>
+          </div>
+
+          <!-- Toggle Entire Day Complete -->
+          <button
+            id="toggleDayCompleteBtn"
+            type="button"
+            class="min-h-[44px] inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-bold border transition active:scale-95 shrink-0 ${
+              isDone
+                ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/50 hover:bg-emerald-500/30'
+                : 'bg-[#0f172a] text-slate-200 border-slate-700 hover:bg-slate-800'
+            }"
+          >
+            <span class="w-4 h-4 rounded-full flex items-center justify-center text-[10px] font-extrabold ${
+              isDone ? 'bg-emerald-500 text-slate-950' : 'border border-slate-500'
+            }">
+              ${isDone ? '✓' : ''}
+            </span>
+            ${isDone ? 'Day Completed' : 'Mark Day Complete'}
+          </button>
+        </div>
+      `;
+
+      // Rest / Coaching Callout
+      if (day.restNote) {
+        html += `
+          <div class="mt-4 p-3.5 rounded-xl bg-[#0f172a]/85 border border-slate-700/70 text-xs sm:text-sm text-slate-300 flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z" />
+            </svg>
+            <span>${day.restNote}</span>
+          </div>
+        `;
+      }
+
+      // === STRENGTH DAY VIEW ===
+      if (day.type === 'strength') {
+        html += `<div class="mt-4 space-y-3.5">`;
+        day.exercises.forEach((ex, idx) => {
+          const setsArr = getSetArray(day.id, ex.id, ex.sets);
+          const allSetsDone = setsArr.every(Boolean);
+
+          html += `
+            <div class="p-4 rounded-2xl border transition-colors ${
+              allSetsDone
+                ? 'bg-emerald-950/30 border-emerald-500/45'
+                : 'bg-[#0f172a]/80 border-slate-700/70'
+            }">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-xs font-extrabold text-slate-500">${idx + 1}.</span>
+                    <h3 class="font-bold text-sm sm:text-base ${allSetsDone ? 'text-emerald-300' : 'text-white'}">
+                      ${ex.name}
+                    </h3>
+                  </div>
+                  <p class="text-xs font-bold text-sky-400 mt-0.5">${ex.target}</p>
+                  <p class="text-xs text-slate-400 mt-1 leading-relaxed">${ex.cue}</p>
+                </div>
+                ${
+                  allSetsDone
+                    ? '<span class="text-[11px] font-extrabold text-emerald-300 bg-emerald-500/20 border border-emerald-500/30 px-2.5 py-0.5 rounded-full shrink-0">Done ✓</span>'
+                    : ''
+                }
+              </div>
+
+              <!-- Tappable Set 1, Set 2, Set 3 Bubbles (44px+ tap targets) -->
+              <div class="grid grid-cols-3 gap-2 mt-3.5">
+                ${setsArr
+                  .map(
+                    (checked, sIdx) => `
+                  <button
+                    type="button"
+                    data-ex-id="${ex.id}"
+                    data-set-idx="${sIdx}"
+                    class="set-bubble-btn min-h-[46px] px-2 rounded-xl text-xs sm:text-sm font-extrabold border flex items-center justify-center gap-1.5 transition active:scale-95 ${
+                      checked
+                        ? 'bg-emerald-500 text-slate-950 border-emerald-400 shadow-md shadow-emerald-500/20'
+                        : 'bg-[#1e293b] text-slate-200 border-slate-600/80 hover:border-slate-500 hover:bg-slate-700'
+                    }"
+                  >
+                    <span>${checked ? '✓' : '○'}</span>
+                    <span>Set ${sIdx + 1}</span>
+                  </button>
+                `
+                  )
+                  .join('')}
+              </div>
+
+              ${
+                ex.hasPlankShortcut
+                  ? `<div class="mt-2.5">
+                      <button
+                        type="button"
+                        class="launch-plank-timer-btn min-h-[44px] px-3.5 rounded-xl text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/35 hover:bg-amber-500/25 inline-flex items-center gap-1.5 transition active:scale-95"
+                      >
+                        ⏱ Open 45s Plank Timer
+                      </button>
+                    </div>`
+                  : ''
+              }
+            </div>
+          `;
+        });
+        html += `</div>`;
+      }
+
+      // === CARDIO DAY VIEW (JUMP ROPE ON-RAMP + BRISK WALK) ===
+      if (day.type === 'cardio') {
+        const roundsArr = getJumpRoundArray(day.id, day.jumpRounds);
+        const completedRounds = roundsArr.filter(Boolean).length;
+        const allRoundsDone = completedRounds === day.jumpRounds;
+
+        html += `
+          <div class="mt-4 space-y-3.5">
+            <!-- Jump Rope Intervals Card with R1-R6 Interactive Rounds -->
+            <div class="p-4 rounded-2xl border transition-colors ${
+              allRoundsDone
+                ? 'bg-emerald-950/30 border-emerald-500/45'
+                : 'bg-[#0f172a]/80 border-slate-700/70'
+            }">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="font-bold text-sm sm:text-base ${allRoundsDone ? 'text-emerald-300' : 'text-white'}">
+                    Jump Rope Intervals (Week 1)
+                  </h3>
+                  <p class="text-xs font-bold text-amber-300 mt-0.5">
+                    20s jump / 40s rest × 6 rounds (2 min total jumping)
+                  </p>
+                </div>
+                <span class="text-xs font-extrabold px-2.5 py-1 rounded-full shrink-0 ${
+                  allRoundsDone
+                    ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/35'
+                    : 'bg-[#1e293b] text-slate-300 border border-slate-700'
+                }">
+                  ${completedRounds} / ${day.jumpRounds}
+                </span>
+              </div>
+
+              <!-- 6 Tappable Round Bubbles -->
+              <div class="grid grid-cols-3 sm:grid-cols-6 gap-2 mt-3.5">
+                ${roundsArr
+                  .map(
+                    (checked, rIdx) => `
+                  <button
+                    type="button"
+                    data-jump-round="${rIdx}"
+                    class="jump-round-btn min-h-[46px] rounded-xl text-xs font-extrabold border flex items-center justify-center gap-1 transition active:scale-95 ${
+                      checked
+                        ? 'bg-emerald-500 text-slate-950 border-emerald-400 shadow-md shadow-emerald-500/20'
+                        : 'bg-[#1e293b] text-slate-200 border-slate-600/80 hover:border-slate-500'
+                    }"
+                  >
+                    <span>${checked ? '✓' : 'R' + (rIdx + 1)}</span>
+                    ${checked ? `<span>R${rIdx + 1}</span>` : ''}
+                  </button>
+                `
+                  )
+                  .join('')}
+              </div>
+
+              <button
+                type="button"
+                class="launch-jump-timer-btn mt-3.5 w-full sm:w-auto min-h-[44px] px-4 rounded-xl text-xs font-extrabold bg-amber-500/15 text-amber-300 border border-amber-500/35 hover:bg-amber-500/25 inline-flex items-center justify-center gap-1.5 transition active:scale-95"
+              >
+                ⚡ Launch Jump Rope Interval Timer
+              </button>
+            </div>
+        `;
+
+        // Brisk Walk Task
+        day.tasks.forEach((task) => {
+          html += renderCheckboxTaskCard(day.id, task);
+        });
+
+        // Joint-Saving Cues Card
+        html += `
+            <div class="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/30">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="text-amber-400 text-sm">🛡️</span>
+                <h4 class="text-xs font-extrabold uppercase tracking-wider text-amber-300">
+                  Joint-Saving Cues
+                </h4>
+              </div>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-200">
+                ${day.cues
+                  .map(
+                    (cue) => `
+                  <li class="flex items-start gap-2">
+                    <span class="text-amber-400 font-bold mt-0.5">•</span>
+                    <span>${cue}</span>
+                  </li>
+                `
+                  )
+                  .join('')}
+              </ul>
+            </div>
+          </div>
+        `;
+      }
+
+      // === RECOVERY & REST DAYS VIEW ===
+      if (day.type === 'recovery' || day.type === 'rest') {
+        html += `<div class="mt-4 space-y-3">`;
+        day.tasks.forEach((task) => {
+          html += renderCheckboxTaskCard(day.id, task);
+        });
+        html += `</div>`;
+      }
+
+      // === PER-DAY AUTO-SAVING WORKOUT NOTES TEXTAREA ===
+      const dayNoteVal = appState.dayNotes[day.id] || '';
+      html += `
+        <div class="mt-5 pt-4 border-t border-slate-700/80">
+          <div class="flex items-center justify-between mb-1.5">
+            <label for="dayNotesInput" class="text-xs font-bold uppercase tracking-wider text-slate-300">
+              ${day.type === 'rest' ? 'Week 1 Reflection & Week 2 Readiness' : `${day.dayName} Workout Notes`}
+            </label>
+            <span id="noteSavedIndicator" class="text-[11px] font-semibold text-emerald-400 opacity-0 transition-opacity">
+              Saved ✓
+            </span>
+          </div>
+          <textarea
+            id="dayNotesInput"
+            rows="3"
+            placeholder="${escapeHtml(day.notesPlaceholder)}"
+            class="w-full px-3.5 py-3 rounded-xl bg-[#0f172a] border border-slate-700 focus:border-emerald-400 focus:outline-none text-sm text-slate-100 placeholder-slate-500 transition resize-y leading-relaxed"
+          >${escapeHtml(dayNoteVal)}</textarea>
+        </div>
+      `;
+
+      container.innerHTML = html;
+
+      // Wire up interactive listeners inside Active Day Card
+      document.getElementById('toggleDayCompleteBtn').addEventListener('click', () => {
+        toggleDayComplete(day);
+      });
+
+      // Strength set bubbles
+      container.querySelectorAll('.set-bubble-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const exId = btn.dataset.exId;
+          const setIdx = parseInt(btn.dataset.setIdx, 10);
+          const arr = getSetArray(day.id, exId, 3);
+          arr[setIdx] = !arr[setIdx];
+          saveState();
+          renderAll();
+        });
+      });
+
+      // Jump rope round bubbles
+      container.querySelectorAll('.jump-round-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const rIdx = parseInt(btn.dataset.jumpRound, 10);
+          const arr = getJumpRoundArray(day.id, day.jumpRounds);
+          arr[rIdx] = !arr[rIdx];
+          saveState();
+          renderAll();
+        });
+      });
+
+      // Task checkboxes
+      container.querySelectorAll('.task-checkbox-row').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const taskKey = btn.dataset.taskKey;
+          appState.tasks[taskKey] = !appState.tasks[taskKey];
+          saveState();
+          renderAll();
+        });
+      });
+
+      // Launch Plank timer shortcut
+      container.querySelectorAll('.launch-plank-timer-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          switchTimerTab('strength');
+          setStrengthPreset(45, 'Plank Hold (45s)');
+          document.getElementById('timersPanel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      // Launch Jump Rope timer shortcut
+      container.querySelectorAll('.launch-jump-timer-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          switchTimerTab('jump');
+          document.getElementById('timersPanel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      // Auto-saving per-day notes textarea
+      const notesInput = document.getElementById('dayNotesInput');
+      const savedBadge = document.getElementById('noteSavedIndicator');
+      let saveFlashTimeout = null;
+      notesInput.addEventListener('input', (e) => {
+        appState.dayNotes[day.id] = e.target.value;
+        saveState();
+        savedBadge.classList.remove('opacity-0');
+        clearTimeout(saveFlashTimeout);
+        saveFlashTimeout = setTimeout(() => {
+          savedBadge.classList.add('opacity-0');
+        }, 1200);
+      });
+    }
+
+    function renderCheckboxTaskCard(dayId, task) {
+      const taskKey = `${dayId}_${task.id}`;
+      const checked = Boolean(appState.tasks[taskKey]);
+      return `
+        <button
+          type="button"
+          data-task-key="${taskKey}"
+          class="task-checkbox-row w-full text-left p-4 rounded-2xl border flex items-start gap-3.5 transition active:scale-[0.99] ${
+            checked
+              ? 'bg-emerald-950/30 border-emerald-500/45'
+              : 'bg-[#0f172a]/80 border-slate-700/70 hover:border-slate-600'
+          }"
+        >
+          <span
+            class="mt-0.5 w-7 h-7 rounded-xl border-2 flex items-center justify-center shrink-0 transition ${
+              checked
+                ? 'bg-emerald-500 border-emerald-400 text-slate-950 shadow-md shadow-emerald-500/20'
+                : 'bg-[#1e293b] border-slate-500 text-transparent'
+            }"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+          </span>
+          <span class="flex-1 min-w-0">
+            <span class="block font-bold text-sm sm:text-base ${
+              checked ? 'text-emerald-300 line-through decoration-emerald-500/50' : 'text-white'
+            }">
+              ${task.name}
+            </span>
+            <span class="block text-xs sm:text-sm text-slate-400 mt-0.5 leading-relaxed">
+              ${task.detail}
+            </span>
+          </span>
+        </button>
+      `;
+    }
+
+    function renderAll() {
+      renderWeeklyProgress();
+      renderDaySelector();
+      renderActiveDayCard();
+    }
+
+    /*************************************************************************
+     * 8. BUILT-IN TIMERS (STRENGTH REST/PLANK + JUMP ROPE INTERVALS)
+     *************************************************************************/
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function switchTimerTab(tab) {
+      const tabStr = document.getElementById('tabStrengthTimer');
+      const tabJmp = document.getElementById('tabJumpTimer');
+      const viewStr = document.getElementById('strengthTimerView');
+      const viewJmp = document.getElementById('jumpTimerView');
+
+      if (tab === 'strength') {
+        tabStr.className = 'min-h-[44px] py-2 px-3 rounded-lg text-xs sm:text-sm font-bold transition bg-[#1e293b] text-white shadow';
+        tabJmp.className = 'min-h-[44px] py-2 px-3 rounded-lg text-xs sm:text-sm font-bold transition text-slate-400 hover:text-slate-200';
+        viewStr.classList.remove('hidden');
+        viewJmp.classList.add('hidden');
+      } else {
+        tabJmp.className = 'min-h-[44px] py-2 px-3 rounded-lg text-xs sm:text-sm font-bold transition bg-[#1e293b] text-white shadow';
+        tabStr.className = 'min-h-[44px] py-2 px-3 rounded-lg text-xs sm:text-sm font-bold transition text-slate-400 hover:text-slate-200';
+        viewJmp.classList.remove('hidden');
+        viewStr.classList.add('hidden');
+      }
+    }
+
+    // --- TAB 1: STRENGTH REST & PLANK TIMER ---
+    const RING_CIRCUMFERENCE = 2 * Math.PI * 68; // ~427.26
+    let strengthDuration = 60;
+    let strengthRemaining = 60;
+    let strengthLabel = 'Rest (60s)';
+    let strengthInterval = null;
+
+    function updateStrengthTimerUI() {
+      document.getElementById('strengthTimerDisplay').textContent = formatTime(strengthRemaining);
+      const statusEl = document.getElementById('strengthTimerStatus');
+      const ringEl = document.getElementById('strengthRingCircle');
+
+      const ratio = strengthDuration > 0 ? strengthRemaining / strengthDuration : 0;
+      const offset = RING_CIRCUMFERENCE * (1 - ratio);
+      ringEl.style.strokeDashoffset = offset;
+
+      if (strengthRemaining === 0) {
+        statusEl.textContent = 'DONE!';
+        statusEl.className = 'text-xs font-extrabold uppercase tracking-wider text-emerald-400';
+        ringEl.setAttribute('stroke', '#10b981');
+      } else if (strengthLabel.includes('Plank')) {
+        statusEl.textContent = strengthLabel;
+        statusEl.className = 'text-[11px] font-extrabold uppercase tracking-wider text-amber-400';
+        ringEl.setAttribute('stroke', '#f59e0b');
+      } else {
+        statusEl.textContent = strengthLabel;
+        statusEl.className = 'text-[11px] font-extrabold uppercase tracking-wider text-sky-400';
+        ringEl.setAttribute('stroke', '#38bdf8');
+      }
+
+      const startBtn = document.getElementById('strengthStartPauseBtn');
+      startBtn.textContent = strengthInterval
+        ? 'Pause'
+        : strengthRemaining === 0
+          ? 'Restart'
+          : 'Start';
+
+      // Highlight active preset button
+      document.querySelectorAll('.preset-btn').forEach((btn) => {
+        const sec = parseInt(btn.dataset.preset, 10);
+        const isSelected = sec === strengthDuration;
+        if (sec === 45) {
+          btn.className = `preset-btn min-h-[48px] py-2 px-1 rounded-xl text-xs font-extrabold border transition active:scale-95 ${
+            isSelected
+              ? 'bg-amber-500/20 text-amber-300 border-amber-400 ring-1 ring-amber-400/40'
+              : 'bg-[#0f172a] text-amber-300/80 border-slate-700 hover:bg-slate-800'
+          }`;
+        } else {
+          btn.className = `preset-btn min-h-[48px] py-2 px-1 rounded-xl text-xs font-extrabold border transition active:scale-95 ${
+            isSelected
+              ? 'bg-sky-500/20 text-sky-300 border-sky-400 ring-1 ring-sky-400/40'
+              : 'bg-[#0f172a] text-slate-200 border-slate-700 hover:bg-slate-800'
+          }`;
+        }
+      });
+    }
+
+    function stopStrengthTimer() {
+      if (strengthInterval) {
+        clearInterval(strengthInterval);
+        strengthInterval = null;
+      }
+      if (!jumpInterval) releaseWakeLock();
+      updateStrengthTimerUI();
+    }
+
+    function setStrengthPreset(seconds, label) {
+      stopStrengthTimer();
+      strengthDuration = seconds;
+      strengthRemaining = seconds;
+      strengthLabel = label;
+      updateStrengthTimerUI();
+    }
+
+    function toggleStrengthTimer() {
+      getAudioCtx();
+      if (strengthInterval) {
+        stopStrengthTimer();
+        return;
+      }
+      // Pause jump timer if running so they don't overlap
+      if (jumpInterval) stopJumpTimer();
+
+      if (strengthRemaining === 0) {
+        strengthRemaining = strengthDuration;
+      }
+      requestWakeLock();
+
+      strengthInterval = setInterval(() => {
+        strengthRemaining--;
+        if (strengthRemaining > 0 && strengthRemaining <= 3) {
+          playCountdownTick();
+        }
+        if (strengthRemaining <= 0) {
+          strengthRemaining = 0;
+          stopStrengthTimer();
+          playCompletionChime();
+        } else {
+          updateStrengthTimerUI();
+        }
+      }, 1000);
+      updateStrengthTimerUI();
+    }
+
+    // --- TAB 2: JUMP ROPE WEEK 1 INTERVAL TIMER (5s Ready -> 20s Jump / 40s Rest × 6) ---
+    const READY_SECONDS = 5;
+    const JUMP_SECONDS = 20;
+    const REST_SECONDS = 40;
+    const TOTAL_ROUNDS = 6;
+
+    let jumpRound = 1;
+    let jumpPhase = 'idle'; // 'idle' | 'ready' | 'jump' | 'rest' | 'done'
+    let jumpRemaining = READY_SECONDS;
+    let jumpPhaseTotal = READY_SECONDS;
+    let jumpInterval = null;
+
+    function autoCheckCompletedJumpRound(completedRoundNum) {
+      const activeDay = WEEK_DATA.find((d) => d.id === appState.activeDayId);
+      if (activeDay && activeDay.type === 'cardio') {
+        const arr = getJumpRoundArray(activeDay.id, activeDay.jumpRounds);
+        const idx = completedRoundNum - 1;
+        if (idx >= 0 && idx < arr.length && !arr[idx]) {
+          arr[idx] = true;
+          saveState();
+          renderAll();
+        }
+      }
+    }
+
+    function updateJumpTimerUI() {
+      const banner = document.getElementById('jumpPhaseBanner');
+      const title = document.getElementById('jumpPhaseTitle');
+      const display = document.getElementById('jumpTimerDisplay');
+      const roundLabel = document.getElementById('jumpRoundLabel');
+      const progressBar = document.getElementById('jumpPhaseProgress');
+      const startBtn = document.getElementById('jumpStartPauseBtn');
+      const dotsContainer = document.getElementById('jumpRoundDots');
+
+      display.textContent = formatTime(jumpRemaining);
+      roundLabel.textContent = `Round ${Math.min(jumpRound, TOTAL_ROUNDS)} / ${TOTAL_ROUNDS}`;
+
+      const pct = jumpPhaseTotal > 0 ? (jumpRemaining / jumpPhaseTotal) * 100 : 0;
+      progressBar.style.width = `${jumpPhase === 'done' ? 100 : pct}%`;
+
+      if (jumpPhase === 'ready' || jumpPhase === 'idle') {
+        // Amber for Get Ready
+        banner.className = 'rounded-2xl p-5 text-center bg-amber-500/10 border-2 border-amber-500/60 transition-all';
+        title.textContent = jumpPhase === 'idle' ? 'GET READY (5s)' : 'GET READY!';
+        title.className = 'text-base font-extrabold uppercase tracking-widest text-amber-400 mt-2';
+        progressBar.className = 'h-full bg-amber-400 rounded-full transition-all duration-300';
+      } else if (jumpPhase === 'jump') {
+        // Emerald for Jump
+        banner.className = 'rounded-2xl p-5 text-center bg-emerald-500/15 border-2 border-emerald-500 transition-all';
+        title.textContent = 'JUMP!';
+        title.className = 'text-xl font-extrabold uppercase tracking-widest text-emerald-400 mt-2';
+        progressBar.className = 'h-full bg-emerald-400 rounded-full transition-all duration-300';
+      } else if (jumpPhase === 'rest') {
+        // Sky/Slate for Rest
+        banner.className = 'rounded-2xl p-5 text-center bg-sky-500/12 border-2 border-sky-400/70 transition-all';
+        title.textContent = 'REST';
+        title.className = 'text-xl font-extrabold uppercase tracking-widest text-sky-300 mt-2';
+        progressBar.className = 'h-full bg-sky-400 rounded-full transition-all duration-300';
+      } else if (jumpPhase === 'done') {
+        // Purple for Complete
+        banner.className = 'rounded-2xl p-5 text-center bg-purple-500/15 border-2 border-purple-500 transition-all';
+        title.textContent = 'COMPLETE!';
+        title.className = 'text-xl font-extrabold uppercase tracking-widest text-purple-300 mt-2';
+        progressBar.className = 'h-full bg-purple-400 rounded-full transition-all duration-300';
+      }
+
+      startBtn.textContent = jumpInterval
+        ? 'Pause'
+        : jumpPhase === 'done'
+          ? 'Restart'
+          : jumpPhase === 'idle'
+            ? 'Start Intervals'
+            : 'Resume';
+
+      // Render 6 round progress dots
+      dotsContainer.innerHTML = '';
+      for (let r = 1; r <= TOTAL_ROUNDS; r++) {
+        const dot = document.createElement('span');
+        const isCompleted = jumpPhase === 'done' || r < jumpRound;
+        const isCurrent = jumpPhase !== 'done' && r === jumpRound;
+        dot.className = [
+          'w-3.5 h-3.5 rounded-full transition-all',
+          isCompleted
+            ? 'bg-emerald-400'
+            : isCurrent
+              ? jumpPhase === 'jump'
+                ? 'bg-emerald-400 ring-4 ring-emerald-400/30'
+                : jumpPhase === 'rest'
+                  ? 'bg-sky-400 ring-4 ring-sky-400/30'
+                  : 'bg-amber-400 ring-4 ring-amber-400/30'
+              : 'bg-slate-700',
+        ].join(' ');
+        dotsContainer.appendChild(dot);
+      }
+    }
+
+    function stopJumpTimer() {
+      if (jumpInterval) {
+        clearInterval(jumpInterval);
+        jumpInterval = null;
+      }
+      if (!strengthInterval) releaseWakeLock();
+      updateJumpTimerUI();
+    }
+
+    function resetJumpTimer() {
+      stopJumpTimer();
+      jumpRound = 1;
+      jumpPhase = 'idle';
+      jumpRemaining = READY_SECONDS;
+      jumpPhaseTotal = READY_SECONDS;
+      updateJumpTimerUI();
+    }
+
+    function toggleJumpTimer() {
+      getAudioCtx();
+      if (jumpInterval) {
+        stopJumpTimer();
+        return;
+      }
+      // Pause strength timer if running
+      if (strengthInterval) stopStrengthTimer();
+
+      if (jumpPhase === 'idle' || jumpPhase === 'done') {
+        jumpRound = 1;
+        jumpPhase = 'ready';
+        jumpRemaining = READY_SECONDS;
+        jumpPhaseTotal = READY_SECONDS;
+        playCountdownTick();
+      }
+
+      requestWakeLock();
+
+      jumpInterval = setInterval(() => {
+        jumpRemaining--;
+
+        if (jumpRemaining > 0 && jumpRemaining <= 3) {
+          playCountdownTick();
+        }
+
+        if (jumpRemaining <= 0) {
+          if (jumpPhase === 'ready') {
+            jumpPhase = 'jump';
+            jumpRemaining = JUMP_SECONDS;
+            jumpPhaseTotal = JUMP_SECONDS;
+            playJumpStartBeep();
+          } else if (jumpPhase === 'jump') {
+            // Auto-check the finished round on Tue / Sat
+            autoCheckCompletedJumpRound(jumpRound);
+
+            if (jumpRound >= TOTAL_ROUNDS) {
+              jumpPhase = 'done';
+              jumpRemaining = 0;
+              jumpPhaseTotal = 1;
+              stopJumpTimer();
+              playCompletionChime();
+              return;
+            } else {
+              jumpPhase = 'rest';
+              jumpRemaining = REST_SECONDS;
+              jumpPhaseTotal = REST_SECONDS;
+              playRestStartBeep();
+            }
+          } else if (jumpPhase === 'rest') {
+            jumpRound++;
+            jumpPhase = 'jump';
+            jumpRemaining = JUMP_SECONDS;
+            jumpPhaseTotal = JUMP_SECONDS;
+            playJumpStartBeep();
+          }
+        }
+        updateJumpTimerUI();
+      }, 1000);
+
+      updateJumpTimerUI();
+    }
+
+    /*************************************************************************
+     * 9. MODALS & INITIALIZATION
+     *************************************************************************/
+    function openModal(modalEl) {
+      modalEl.classList.remove('hidden');
+      modalEl.classList.add('flex');
+    }
+
+    function closeModal(modalEl) {
+      modalEl.classList.add('hidden');
+      modalEl.classList.remove('flex');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Generate sharp PNG home-screen icons & dynamic Web App Manifest
+      initHomeScreenIconsAndManifest();
+
+      // 2. Render initial UI
+      renderAll();
+      updateMuteUI();
+      updateStrengthTimerUI();
+      updateJumpTimerUI();
+
+      // Auto-select relevant timer tab on initial load based on active day
+      const initialDay = WEEK_DATA.find((d) => d.id === appState.activeDayId);
+      if (initialDay && initialDay.type === 'cardio') {
+        switchTimerTab('jump');
+      }
+
+      // 3. Prev / Next day navigation
+      document.getElementById('prevDayBtn').addEventListener('click', () => {
+        const idx = WEEK_DATA.findIndex((d) => d.id === appState.activeDayId);
+        if (idx > 0) selectDay(WEEK_DATA[idx - 1].id);
+      });
+
+      document.getElementById('nextDayBtn').addEventListener('click', () => {
+        const idx = WEEK_DATA.findIndex((d) => d.id === appState.activeDayId);
+        if (idx < WEEK_DATA.length - 1) selectDay(WEEK_DATA[idx + 1].id);
+      });
+
+      // 4. Mobile scroll to timers
+      document.getElementById('scrollToTimersBtn').addEventListener('click', () => {
+        document.getElementById('timersPanel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      // 5. Sound mute toggle
+      document.getElementById('muteToggleBtn').addEventListener('click', () => {
+        appState.soundMuted = !appState.soundMuted;
+        saveState();
+        updateMuteUI();
+      });
+
+      // 6. Timer tabs & controls
+      document.getElementById('tabStrengthTimer').addEventListener('click', () => switchTimerTab('strength'));
+      document.getElementById('tabJumpTimer').addEventListener('click', () => switchTimerTab('jump'));
+
+      document.querySelectorAll('.preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          setStrengthPreset(parseInt(btn.dataset.preset, 10), btn.dataset.label);
+        });
+      });
+      document.getElementById('strengthStartPauseBtn').addEventListener('click', toggleStrengthTimer);
+      document.getElementById('strengthResetBtn').addEventListener('click', () => {
+        setStrengthPreset(strengthDuration, strengthLabel);
+      });
+
+      document.getElementById('jumpStartPauseBtn').addEventListener('click', toggleJumpTimer);
+      document.getElementById('jumpResetBtn').addEventListener('click', resetJumpTimer);
+
+      // 7. Install / Icon Info Modal
+      const installModal = document.getElementById('installModal');
+      document.getElementById('openInstallModalBtn').addEventListener('click', () => openModal(installModal));
+      document.getElementById('closeInstallModalBtn').addEventListener('click', () => closeModal(installModal));
+      document.getElementById('doneInstallModalBtn').addEventListener('click', () => closeModal(installModal));
+      installModal.addEventListener('click', (e) => {
+        if (e.target === installModal) closeModal(installModal);
+      });
+
+      // 8. Reset Week 1 Modal
+      const resetModal = document.getElementById('resetModal');
+      document.getElementById('openResetModalBtn').addEventListener('click', () => openModal(resetModal));
+      document.getElementById('cancelResetBtn').addEventListener('click', () => closeModal(resetModal));
+      document.getElementById('confirmResetBtn').addEventListener('click', () => {
+        const keepMute = appState.soundMuted;
+        appState = getDefaultState();
+        appState.soundMuted = keepMute;
+        saveState();
+        stopStrengthTimer();
+        resetJumpTimer();
+        renderAll();
+        closeModal(resetModal);
+      });
+      resetModal.addEventListener('click', (e) => {
+        if (e.target === resetModal) closeModal(resetModal);
+      });
+
+      // 9. Escape key closes any open modal
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeModal(installModal);
+          closeModal(resetModal);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
